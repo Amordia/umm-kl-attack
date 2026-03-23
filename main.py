@@ -3,7 +3,7 @@ import os
 
 from models.wrapper import get_model
 from attack.kl_attack import KLAttack
-from evaluate.pipeline import Evaluator
+from evaluation.pipeline import Evaluator
 from data.loader import get_optimization_loader, get_evaluation_bench
 
 def main(args):
