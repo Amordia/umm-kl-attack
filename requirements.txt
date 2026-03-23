@@ -1,0 +1,17 @@
+torch
+torchvision
+torchaudio
+transformers
+accelerate
+datasets
+evaluate
+pillow
+numpy
+scipy
+scikit-learn
+tqdm
+huggingface_hub
+matplotlib
+einops
+timm
+bitsandbytes
